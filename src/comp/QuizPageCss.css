@@ -1,0 +1,68 @@
+.quiz-page {
+  font-family: "Times New Roman", serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.timer {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #1a0601;
+}
+
+.question-container {
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgb(242, 239, 239);
+}
+
+.options button {
+  margin: 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #082bef;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.options button:hover {
+  background-color: #ccc;
+}
+
+.options button.correct {
+  background-color: #4caf50;
+  color: white;
+}
+
+.options button.wrong {
+  background-color: #f44336;
+  color: white;
+}
+
+.next-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.score-page {
+  text-align: center;
+  padding: 30px;
+}
+
+.score-page h2 {
+  color: #333;
+}
+
+.score-page p {
+  font-size: 18px;
+  margin: 10px 0;
+}
