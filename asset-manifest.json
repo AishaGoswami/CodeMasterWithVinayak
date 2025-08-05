@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CodeMasterWithVinayak/static/css/main.e4122458.css",
+    "main.js": "/CodeMasterWithVinayak/static/js/main.b958e618.js",
+    "static/js/453.dfd229a3.chunk.js": "/CodeMasterWithVinayak/static/js/453.dfd229a3.chunk.js",
+    "index.html": "/CodeMasterWithVinayak/index.html",
+    "main.e4122458.css.map": "/CodeMasterWithVinayak/static/css/main.e4122458.css.map",
+    "main.b958e618.js.map": "/CodeMasterWithVinayak/static/js/main.b958e618.js.map",
+    "453.dfd229a3.chunk.js.map": "/CodeMasterWithVinayak/static/js/453.dfd229a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e4122458.css",
+    "static/js/main.b958e618.js"
+  ]
+}
